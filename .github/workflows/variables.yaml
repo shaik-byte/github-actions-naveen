@@ -1,0 +1,14 @@
+name: GitHub Variable Example
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print CI/CD Variable
+        run: echo "Application name is ${{ vars.APP_NAME }}"
