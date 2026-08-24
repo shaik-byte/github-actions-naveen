@@ -5,7 +5,9 @@ runs:
 
   steps:
     - name: greething
+      shell: bash
       run: echo "Hello from the composite action!"
 
     - name: goodbye
+      shell: bash
       run: echo "Goodbye from the composite action!"

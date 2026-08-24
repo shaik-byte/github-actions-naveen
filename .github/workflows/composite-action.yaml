@@ -9,4 +9,4 @@ jobs:
 
     steps:
       - name: Run My Composite Action
-        uses: ./.github/actions/my-action/action.yml
+        uses: ./.github/actions/my-action
