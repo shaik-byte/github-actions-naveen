@@ -1,4 +1,5 @@
 name: "My Composite Action"
+description: "Prints greeting and goodbye messages"
 
 runs:
   using: "composite"
