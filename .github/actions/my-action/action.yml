@@ -1,0 +1,11 @@
+name: "My Composite Action"
+
+runs:
+  using: "composite"
+
+  steps:
+    - name: greething
+      run: echo "Hello from the composite action!"
+
+    - name: goodbye
+      run: echo "Goodbye from the composite action!"
